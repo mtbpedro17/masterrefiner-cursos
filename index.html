@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MasterRefiner — Reescrevendo o Código da Indústria</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600;700;900&family=Barlow+Condensed:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══════════════════════════════
+     NAV
+══════════════════════════════ -->
+<nav>
+  <div class="nav-logo">
+    <img src="assets/MR.6.png" alt="MasterRefiner"
+         onerror="this.style.display='none'; document.querySelector('.nav-logo-fallback').style.display='block'">
+    <span class="nav-logo-fallback">MASTERREFINER</span>
+  </div>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#cursos">Cursos</a></li>
+    <li><a href="#comunidade">Comunidade</a></li>
+    <li><a href="#workshop">Workshop</a></li>
+    <li><a href="#comunidade" class="nav-cta">Inscrever-me</a></li>
+  </ul>
+
+  <button class="nav-hamburger" id="nav-hamburger" aria-label="Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</nav>
+
+
+<!-- ══════════════════════════════
+     HERO
+══════════════════════════════ -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">Próximo evento a aproximar-se</div>
+    <h1>Reescrevendo o<br><span>Código</span><br>da Indústria</h1>
+    <p>Formações de elite em Gestão de Projectos, Simulação Industrial e desenvolvimento profissional. Capacitamos os líderes que movem a indústria angolana.</p>
+    <div class="hero-btns">
+      <a href="#workshop" class="btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        Ver Workshop
+      </a>
+      <a href="#cursos" class="btn-secondary">Explorar Cursos</a>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="stat-item">
+      <div class="stat-number" data-counter="workshop">0</div>
+      <div class="stat-label">Cliques Workshop</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number" data-counter="formacoes">0</div>
+      <div class="stat-label">Cliques Formações</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════
+     COUNTER BAR
+══════════════════════════════ -->
+<div class="counter-bar">
+  <div class="counter-bar-inner">
+
+    <div class="counter-item reveal">
+      <div class="counter-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+          <circle cx="9" cy="7" r="4"/>
+          <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+        </svg>
+      </div>
+      <div class="counter-info">
+        <strong data-counter="workshop">0</strong>
+        <span>Interessados no Workshop</span>
+      </div>
+    </div>
+
+    <div class="counter-item reveal">
+      <div class="counter-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+          <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+        </svg>
+      </div>
+      <div class="counter-info">
+        <strong data-counter="formacoes">0</strong>
+        <span>Consultas de Formações</span>
+      </div>
+    </div>
+
+    <div class="counter-item reveal">
+      <div class="counter-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+          <line x1="16" y1="2" x2="16" y2="6"/>
+          <line x1="8" y1="2" x2="8" y2="6"/>
+          <line x1="3" y1="10" x2="21" y2="10"/>
+        </svg>
+      </div>
+      <div class="counter-info">
+        <strong>28 Mar</strong>
+        <span>Data do Próximo Evento</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════
+     WORKSHOP DESTAQUE
+══════════════════════════════ -->
+<div class="workshop-highlight" id="workshop">
+  <img src="assets/1.jpeg" alt="" class="workshop-bg">
+
+  <div class="workshop-inner">
+    <div>
+      <div class="workshop-tag">
+        <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>
+        Em Destaque — Próximo Evento
+      </div>
+      <h2>Workshop <span>Gestão de</span><br>Projectos</h2>
+      <div class="workshop-meta">
+        <div class="workshop-meta-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          28 de Março, 2026
+        </div>
+        <div class="workshop-meta-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          2 Dias Intensivos
+        </div>
+        <div class="workshop-meta-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Luanda, Angola
+        </div>
+      </div>
+      <a href="#" class="btn-primary"
+         onclick="trackClick('workshop'); openModal('Workshop Gestão de Projectos', 35000, 75000); return false;">
+        Garantir Vaga
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="5" y1="12" x2="19" y2="12"/>
+          <polyline points="12 5 19 12 12 19"/>
+        </svg>
+      </a>
+    </div>
+
+    <div class="countdown-block">
+      <div class="countdown-unit">
+        <span class="countdown-number" id="cd-days">00</span>
+        <span class="countdown-label">Dias</span>
+      </div>
+      <span class="countdown-sep">:</span>
+      <div class="countdown-unit">
+        <span class="countdown-number" id="cd-hours">00</span>
+        <span class="countdown-label">Horas</span>
+      </div>
+      <span class="countdown-sep">:</span>
+      <div class="countdown-unit">
+        <span class="countdown-number" id="cd-mins">00</span>
+        <span class="countdown-label">Min</span>
+      </div>
+      <span class="countdown-sep">:</span>
+      <div class="countdown-unit">
+        <span class="countdown-number" id="cd-secs">00</span>
+        <span class="countdown-label">Seg</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════
+     CURSOS
+══════════════════════════════ -->
+<section class="cursos-section" id="cursos">
+  <div class="section-inner">
+    <span class="section-tag">Formações & Programas</span>
+    <h2 class="section-title">Todos os Cursos</h2>
+    <p class="section-subtitle">Programas desenhados para profissionais que querem elevar o seu nível técnico e de liderança na indústria.</p>
+
+    <div class="cursos-grid">
+
+      <!-- Card 1 — Gestão de Projectos -->
+      <div class="curso-card curso-card-featured reveal"
+           onclick="trackClick('formacoes'); openModal('Gestão de Projectos', 45000, 95000)">
+        <div class="curso-img">
+          <img src="assets/1.jpeg" alt="Gestão de Projectos">
+          <div class="curso-img-overlay"></div>
+          <div class="curso-featured-badge">Em destaque</div>
+        </div>
+        <div class="curso-body">
+          <div class="curso-category">Gestão & Liderança</div>
+          <div class="curso-title">Gestão de Projectos</div>
+          <p class="curso-desc">Domine metodologias ágeis e tradicionais de gestão de projectos. Desenvolva competências para liderar equipas e entregar resultados excepcionais.</p>
+          <div class="curso-footer">
+            <div class="curso-price">
+              A partir de 45.000 Kz
+              <small>Particular / Empresa</small>
+            </div>
+            <span class="curso-btn">Inscrever</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 — Workshop -->
+      <div class="curso-card reveal"
+           onclick="trackClick('formacoes'); openModal('Workshop — Gestão de Projectos', 35000, 75000)">
+        <div class="curso-img">
+          <img src="assets/2.jpeg" alt="Workshop Gestão de Projectos">
+          <div class="curso-img-overlay"></div>
+        </div>
+        <div class="curso-body">
+          <div class="curso-category">Workshop Intensivo</div>
+          <div class="curso-title">Workshop — Gestão de Projectos</div>
+          <p class="curso-desc">Formato intensivo de 2 dias. Aplicação prática e imediata dos princípios fundamentais de gestão para o contexto industrial angolano.</p>
+          <div class="curso-footer">
+            <div class="curso-price">
+              A partir de 35.000 Kz
+              <small>Particular / Empresa</small>
+            </div>
+            <span class="curso-btn">Inscrever</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 — Simulação -->
+      <div class="curso-card reveal"
+           onclick="trackClick('formacoes'); openModal('Simulação de Processos Industriais', 55000, 120000)">
+        <div class="curso-img">
+          <img src="assets/3.jpeg" alt="Simulação de Processos Industriais">
+          <div class="curso-img-overlay"></div>
+        </div>
+        <div class="curso-body">
+          <div class="curso-category">Engenharia Industrial</div>
+          <div class="curso-title">Simulação de Processos Industriais</div>
+          <p class="curso-desc">Aprenda a modelar, simular e optimizar processos industriais complexos utilizando ferramentas de classe mundial.</p>
+          <div class="curso-footer">
+            <div class="curso-price">
+              A partir de 55.000 Kz
+              <small>Particular / Empresa</small>
+            </div>
+            <span class="curso-btn">Inscrever</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════
+     COMUNIDADE
+══════════════════════════════ -->
+<section class="comunidade-section" id="comunidade">
+  <div class="comunidade-inner">
+
+    <div class="comunidade-visual reveal">
+      <div class="comunidade-card-big">
+        <h3>Comunidade de<br>Gestão de Projectos</h3>
+        <div class="comunidade-programs">
+
+          <div class="comunidade-program-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            <div>
+              <span>Programa</span>
+              Workshop de Gestão de Projectos
+            </div>
+          </div>
+
+          <div class="comunidade-program-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            <div>
+              <span>Programa</span>
+              Oficina de Projectos
+            </div>
+          </div>
+
+          <div class="comunidade-program-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            <div>
+              <span>Benefício</span>
+              Networking com profissionais da indústria
+            </div>
+          </div>
+
+          <div class="comunidade-program-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            <div>
+              <span>Benefício</span>
+              Acesso a materiais exclusivos
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="floating-badge">
+        <strong>+200</strong>
+        <span>Membros Activos</span>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <span class="section-tag">Comunidade</span>
+      <h2 class="section-title">Faça parte da<br>nossa rede</h2>
+      <p class="section-subtitle">Junte-se a uma comunidade crescente de profissionais da indústria angolana. Partilhe experiências, aprenda com os melhores e acelere a sua carreira.</p>
+      <p style="font-size:0.9rem; color:var(--white-dim); line-height:1.7; margin-bottom:1.5rem;">
+        A nossa comunidade é o ponto de encontro entre teoria e prática. Workshops mensais, sessões de mentoria e um grupo activo no WhatsApp para trocar conhecimento em tempo real.
+      </p>
+      <a href="https://wa.me/244900000000" target="_blank" rel="noopener" class="whatsapp-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        Entrar na Comunidade
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════
+     FOOTER
+══════════════════════════════ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="assets/MR_6.png" alt="MasterRefiner" onerror="this.style.display='none'">
+      <p>Reescrevendo o código da indústria. Formações de excelência para profissionais que querem fazer a diferença em Angola e além.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Cursos</h4>
+      <ul>
+        <li><a href="#cursos">Gestão de Projectos</a></li>
+        <li><a href="#workshop">Workshop</a></li>
+        <li><a href="#cursos">Simulação Industrial</a></li>
+        <li><a href="#comunidade">Oficina de Projectos</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Empresa</h4>
+      <ul>
+        <li><a href="#">Sobre Nós</a></li>
+        <li><a href="#comunidade">Comunidade</a></li>
+        <li><a href="#">Contacto</a></li>
+        <li><a href="https://wa.me/244900000000">WhatsApp</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 MasterRefiner. Todos os direitos reservados.</p>
+    <p>Reescrevendo o Código da Indústria</p>
+  </div>
+</footer>
+
+
+<!-- ══════════════════════════════
+     MODAL — INSCRIÇÃO
+══════════════════════════════ -->
+<div class="modal-overlay" id="modal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <h3 id="modal-title">Inscrição</h3>
+    <p class="modal-subtitle" id="modal-subtitle">Seleccione o tipo de inscrição</p>
+
+    <div class="modal-options">
+      <div class="modal-option" onclick="selectType('particular')">
+        <div class="modal-option-icon">👤</div>
+        <div class="modal-option-title">Particular</div>
+        <div class="modal-option-price" id="price-particular">—<small>por pessoa</small></div>
+      </div>
+      <div class="modal-option" onclick="selectType('empresa')">
+        <div class="modal-option-icon">🏢</div>
+        <div class="modal-option-title">Empresa</div>
+        <div class="modal-option-price" id="price-empresa">—<small>por colaborador</small></div>
+      </div>
+    </div>
+
+    <div class="payment-section" id="payment-section">
+      <h4>Referência Multicaixa</h4>
+      <div class="payment-reference">
+        <div class="payment-row">
+          <label>Entidade</label>
+          <strong>12345</strong>
+        </div>
+        <div class="payment-row">
+          <label>Referência</label>
+          <strong id="pay-ref">—</strong>
+        </div>
+        <div class="payment-row">
+          <label>Montante</label>
+          <strong id="pay-amount">—</strong>
+        </div>
+        <div class="payment-row">
+          <label>Validade</label>
+          <strong>48 horas</strong>
+        </div>
+      </div>
+      <p class="payment-note">Após o pagamento, envie o comprovativo via WhatsApp para confirmar a sua inscrição.</p>
+      <a href="https://wa.me/244900000000" target="_blank" rel="noopener" class="whatsapp-btn-sm">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        Enviar Comprovativo
+      </a>
+    </div>
+  </div>
+</div>
+
+
+<script src="main.js"></script>
+</body>
+</html>
